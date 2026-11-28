@@ -1,75 +1,131 @@
-
-
 # EverydayInfo
 
-![EverydayInfo](https://raw.githubusercontent.com/mrabidullah/everydayinfo/main/static/dog-hero.svg)
+<p align="center">
+  <strong>Practical guides, useful tips, and everyday information.</strong><br>
+  <a href="https://everydayinfo.site/">Live Website</a> ·
+  <a href="https://github.com/mrabidullah/everydayinfo">GitHub Repository</a>
+</p>
 
-**EverydayInfo** is a responsive Django 5.2 publishing platform for practical guides and lifestyle information. The live website is available at [https://everydayinfo.site](https://everydayinfo.site).
+<p align="center">
+  <img src="docs/images/01-homepage.png" alt="EverydayInfo live homepage screenshot" width="100%">
+</p>
 
-It includes a modern editorial homepage, searchable articles, topic categories, rich-text Django administration, SEO metadata, sitemap generation, and support for SQLite or MySQL.
+**EverydayInfo** is a Django-based publishing website for practical guides and everyday information. The live website is available at **https://everydayinfo.site/**.
+
+The project includes an editorial homepage, searchable articles, topic categories, Django administration, SEO metadata, sitemap generation, and support for SQLite or MySQL.
+
+> **Screenshot note:** The image paths in this README are prepared for real screenshots of your website. Add your own screenshots using the exact filenames listed below. GitHub will display them automatically after you commit and push the `docs/images/` folder. Do not leave the image files missing, or the image areas will show as broken links.
 
 ## Live Website
 
-- **Website:** https://everydayinfo.site
-- **Search:** https://everydayinfo.site/search/
-- **Administration:** https://everydayinfo.site/admin/
-- **Sitemap:** https://everydayinfo.site/sitemap.xml
-- **Robots:** https://everydayinfo.site/robots.txt
+| Resource | URL |
+| --- | --- |
+| Live website | https://everydayinfo.site/ |
+| Search | https://everydayinfo.site/search/ |
+| Django administration | https://everydayinfo.site/admin/ |
+| Sitemap | https://everydayinfo.site/sitemap.xml |
+| Robots | https://everydayinfo.site/robots.txt |
+| GitHub repository | https://github.com/mrabidullah/everydayinfo |
+
+## Website Screenshots
+
+These ten screenshot positions cover the main public-facing areas of the website. Capture the pages from your live site and save each image in `docs/images/` with the matching filename.
+
+### 1. Homepage
+
+![EverydayInfo homepage](docs/images/01-homepage.png)
+
+### 2. Homepage — featured guides and knowledge hubs
+
+![Featured guides and knowledge hubs](docs/images/02-featured-guides.png)
+
+### 3. Homepage — tools and useful resources
+
+![Tools and useful resources](docs/images/03-tools-section.png)
+
+### 4. Article detail page
+
+![Article detail page](docs/images/04-article-detail.png)
+
+### 5. Article content and reading layout
+
+![Article content layout](docs/images/05-article-content.png)
+
+### 6. Category or topic page
+
+![Category and topic page](docs/images/06-category-page.png)
+
+### 7. Search results
+
+![Search results page](docs/images/07-search-results.png)
+
+### 8. Tools page
+
+![EverydayInfo tools page](docs/images/08-tools-page.png)
+
+### 9. About page
+
+![About EverydayInfo page](docs/images/09-about-page.png)
+
+### 10. Django administration
+
+![Django administration dashboard](docs/images/10-django-admin.png)
 
 ## Features
 
 - Responsive editorial homepage
-- Article publishing and management
+- Published article library
 - Category-based topic hubs
-- Article search with pagination
-- Rich-text TinyMCE editor
-- Author, reviewer, source, and keyword support
+- Article search and pagination
+- TinyMCE rich-text article publishing
+- Article authors and reviewers
+- Research sources and keywords
 - SEO titles and descriptions
-- Canonical URLs
-- Article noindex support
+- Canonical URL and `noindex` support
 - Open Graph and Twitter metadata
 - Article and breadcrumb JSON-LD
-- XML sitemap
-- Robots configuration
-- SQLite local database
-- MySQL production database
-- Tailwind CSS and custom CSS
-- Legacy article migration
-- Configurable homepage settings
-- Veterinary and affiliate disclosure pages
-- Static pages for contact and information
+- XML sitemap and robots configuration
+- SQLite local database support
+- MySQL production database support
+- Tailwind CSS and custom stylesheets
+- Legacy article migration and URL compatibility
+- Public and private media support
+- Static information pages, including contact and policy pages
+- Configurable homepage title and image
 
 ## Technology Stack
 
 | Technology | Purpose |
 | --- | --- |
 | Python 3.10+ | Application runtime |
-| Django 5.2 | Web framework and admin |
+| Django 5.2 | Web framework, ORM, administration, and routing |
 | SQLite | Local development database |
-| MySQL 8+ | Production database |
+| MySQL 8+ | Production database option |
 | Tailwind CSS 4 | Utility CSS compilation |
-| TinyMCE | Rich-text publishing |
+| TinyMCE | Rich-text article editor |
 | Pillow | Image processing |
 | django-tinymce | TinyMCE integration |
-| Bleach | Rich-text sanitization |
+| Bleach | HTML sanitization |
 | python-slugify | Slug generation |
 
 ## Project Structure
 
 ```text
 everydayinfo/
-├── artical/             # Articles, categories, authors, migrations and search
+├── artical/             # Articles, categories, authors, migrations, search and admin
 ├── category_page/       # Category detail pages
-├── confi/               # Django settings, routes, sitemap and WSGI
-├── content/             # Bundled content images
+├── confi/               # Django settings, URLs, sitemap and WSGI
+├── content/             # Bundled static content images
 ├── homepage/            # Homepage media
 ├── images/              # Shared static images
 ├── media/               # Uploaded article and social images
 ├── static/css/          # Tailwind and custom stylesheets
-├── templates/           # Website templates
-├── tool/                # Static pages and tools
-├── .env.example         # Example environment variables
-├── manage.py            # Django command entry point
+├── templates/           # Homepage, article and static page templates
+├── tool/                # Tools and informational pages
+├── docs/
+│   └── images/          # README screenshots
+├── .env.example         # Example environment configuration
+├── manage.py            # Django management entry point
 ├── package.json         # Tailwind build scripts
 └── requirements.txt     # Python dependencies
 ```
@@ -77,21 +133,20 @@ everydayinfo/
 ## Requirements
 
 - Python 3.10 or newer
-- MySQL 8 or newer for production
-- SQLite for local development
-- Node.js and npm only for rebuilding CSS
 - Git
+- SQLite for local development, or MySQL 8+ if configured
+- Node.js and npm only if you need to rebuild Tailwind CSS
 
 ## Local Installation
 
-### 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/mrabidullah/everydayinfo.git
 cd everydayinfo
 ```
 
-### 2. Create a Virtual Environment
+### 2. Create and activate a virtual environment
 
 **Windows PowerShell**
 
@@ -107,14 +162,16 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install Python Packages
+### 3. Install Python dependencies
 
 ```bash
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-### 4. Create the Environment File
+On Windows, installing MySQL support may require Microsoft C++ Build Tools.
+
+### 4. Create the environment file
 
 **Windows PowerShell**
 
@@ -128,15 +185,15 @@ Copy-Item .env.example .env
 cp .env.example .env
 ```
 
-Do not commit the `.env` file.
+Never commit your real `.env` file or production credentials.
 
-### 5. Configure Environment Variables
+### 5. Configure environment variables
 
-Example local configuration:
+The following are example development values. Check `.env.example` and the Django settings in this repository before changing deployment configuration.
 
 ```dotenv
 DJANGO_DEBUG=True
-DJANGO_SECRET_KEY=replace-with-a-random-private-value
+DJANGO_SECRET_KEY=replace-with-a-long-random-development-secret
 DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1
 SITE_URL=http://127.0.0.1:8000
 DJANGO_MEDIA_ROOT=
@@ -151,49 +208,33 @@ MYSQL_HOST=127.0.0.1
 MYSQL_PORT=3306
 ```
 
-## Environment Variables
-
 | Variable | Purpose |
 | --- | --- |
-| `DJANGO_DEBUG` | Enables Django debug mode |
-| `DJANGO_SECRET_KEY` | Cryptographic secret used by Django |
+| `DJANGO_DEBUG` | Enables or disables Django debug mode |
+| `DJANGO_SECRET_KEY` | Django cryptographic secret |
 | `DJANGO_ALLOWED_HOSTS` | Comma-separated allowed hostnames |
-| `SITE_URL` | Canonical public origin without a trailing slash |
+| `SITE_URL` | Canonical site origin without a trailing slash |
 | `DJANGO_MEDIA_ROOT` | Optional external media directory |
 | `DJANGO_STATIC_ROOT` | Optional collected static directory |
-| `MYSQL_DATABASE` | MySQL database name |
+| `MYSQL_DATABASE` | MySQL database name; empty uses SQLite where configured |
 | `MYSQL_USER` | MySQL username |
 | `MYSQL_PASSWORD` | MySQL password |
-| `MYSQL_HOST` | MySQL host |
-| `MYSQL_PORT` | MySQL port |
-| `DJANGO_SECURE_SSL_REDIRECT` | Enables production HTTPS redirects |
-| `DJANGO_HSTS_SECONDS` | HSTS duration in seconds |
+| `MYSQL_HOST` | MySQL server hostname |
+| `MYSQL_PORT` | MySQL server port |
+| `DJANGO_SECURE_SSL_REDIRECT` | Controls HTTPS redirects |
+| `DJANGO_HSTS_SECONDS` | HTTP Strict Transport Security duration |
 
-## Database Configuration
+For production, set `DJANGO_DEBUG=False`, use a unique secret key, configure the correct allowed hosts, and use the HTTPS site origin. Do not copy example passwords into a real deployment.
+
+## Database Setup
 
 ### SQLite
 
-Leave `MYSQL_DATABASE` empty:
-
-```dotenv
-MYSQL_DATABASE=
-```
-
-The project will use `db.sqlite3` in the repository directory.
+Leave `MYSQL_DATABASE` empty if the project settings are configured to use SQLite. Django will use the local database file configured by the project.
 
 ### MySQL
 
-Set `MYSQL_DATABASE` and the MySQL connection variables:
-
-```dotenv
-MYSQL_DATABASE=everydayinfo
-MYSQL_USER=database_user
-MYSQL_PASSWORD=database_password
-MYSQL_HOST=127.0.0.1
-MYSQL_PORT=3306
-```
-
-Create the database:
+Set the MySQL connection variables in `.env`, then create the database:
 
 ```sql
 CREATE DATABASE everydayinfo
@@ -201,89 +242,84 @@ CHARACTER SET utf8mb4
 COLLATE utf8mb4_unicode_ci;
 ```
 
-## Initialize the Project
+Use your actual database name, username, password, and host.
+
+## Run the Project
+
+Apply migrations:
 
 ```bash
 python manage.py migrate
+```
+
+If you are setting up the article application for the first time, follow the migration files and project-specific setup instructions. Do not run a second migration command for the same app unless your project requires it.
+
+Create an administrator:
+
+```bash
 python manage.py createsuperuser
+```
+
+Start the development server:
+
+```bash
 python manage.py runserver
 ```
 
-Open:
+Open the local website:
 
-- **Website:** http://127.0.0.1:8000/
-- **Admin:** http://127.0.0.1:8000/admin/
+- Website: http://127.0.0.1:8000/
+- Admin: http://127.0.0.1:8000/admin/
 
 ## Publishing Articles
 
-1. Open the Django Admin.
-2. Sign in with your superuser account.
-3. Create or select topic categories.
-4. Open **Articles** and select **Add Article**.
+1. Open `/admin/`.
+2. Sign in with a Django administrator account.
+3. Open Categories and create or review topic categories.
+4. Open Articles and choose Add Article.
 5. Enter the title, introduction, excerpt, category, and article body.
-6. Upload a featured image.
+6. Upload or select a featured image.
 7. Set the publication status.
 8. Complete the SEO fields.
-9. Add only genuine author, reviewer, and source information.
+9. Add author, reviewer, and source information only when it is genuine.
 10. Save and publish the article.
 
-### Article SEO Fields
+### Article SEO fields
 
-Each article supports:
+Depending on the model and admin configuration, article SEO fields can include:
 
-- SEO title
-- SEO description
+- SEO title and description
 - Canonical URL override
-- Noindex setting
-- Open Graph title
-- Open Graph description
+- `noindex` setting
+- Open Graph title and description
 - Social image
 - Search intent
 - Research keywords
 - Legacy import reference
 
-Do not publish fabricated authors, reviewers, statistics, credentials, or medical claims.
+Use accurate metadata. Do not invent authors, reviewers, credentials, statistics, or professional endorsements.
 
 ## Homepage Configuration
 
-The homepage can be configured in Django Admin.
-
-Available settings include:
+Homepage settings are managed through Django Admin where configured. Available settings may include:
 
 - Hero title
 - Hero image
-- SEO title
-- SEO description
+- SEO title and description
 - Canonical URL
-- Open Graph title
-- Open Graph description
+- Open Graph title and description
 - Social image
-- Noindex setting
+- `noindex` setting
 
 ## Search
 
-Search articles using:
+The public search route is:
 
 ```text
-/search/?q=search+term
+/search/?q=your+search+term
 ```
 
-For example:
-
-```text
-http://127.0.0.1:8000/search/?q=health
-```
-
-Search includes:
-
-- Article title
-- Introduction
-- Excerpt
-- Rich-text body
-- Category
-- Research keywords
-
-Search pages are marked `noindex`.
+The project search implementation may search article fields such as title, introduction, excerpt, body, category, and research keywords. Search pages are configured as `noindex` and excluded from normal sitemap output in the supplied project documentation.
 
 ## Public Routes
 
@@ -291,68 +327,65 @@ Search pages are marked `noindex`.
 | --- | --- |
 | `/` | Homepage |
 | `/search/` | Article search |
-| `/description/<slug>/` | Published article |
-| `/guide/<pk>/` | Legacy guide redirect |
+| `/description/<slug>/` | Published article detail page |
+| `/guide/<pk>/` | Legacy guide URL / redirect |
 | `/category/<slug>/` | Category article hub |
 | `/tool/` | Tools page |
 | `/about/` | About page |
 | `/trending/` | Trending articles |
-| `/ed/` | Editorial page |
-| `/pr/` | Privacy page |
-| `/sp/` | Support page |
 | `/veterinary-disclaimer/` | Veterinary disclaimer |
 | `/affiliate-disclosure/` | Affiliate disclosure |
 | `/admin/` | Django administration |
 | `/sitemap.xml` | XML sitemap |
 | `/robots.txt` | Robots policy |
 | `/tinymce/` | TinyMCE integration |
-| `/media/<filename>` | Uploaded media during development |
+
+Routes can change as the application evolves; verify `confi/urls.py` for the current URL configuration.
 
 ## Legacy Content Migration
 
-Legacy content is migrated into the unified `Article` model.
+The project documentation describes a management command for synchronizing legacy content into the unified article model.
 
-Before production migration:
+Before running a production migration:
 
 1. Back up the database.
-2. Back up the media directory.
-3. Test migrations on staging.
-4. Synchronize legacy content.
-5. Review all imported copy.
-6. Verify images and internal links.
-7. Verify publication status.
-8. Correct SEO metadata.
-9. Quarantine unsuitable content.
+2. Back up uploaded media.
+3. Test migrations on a staging copy.
+4. Run the legacy import command only after verifying its options and expected behavior.
+5. Review imported content.
+6. Verify internal links and images.
+7. Verify publication status and SEO metadata.
+8. Remove or quarantine unsuitable legacy content.
 
-Synchronize legacy content:
+The documented command is:
 
 ```bash
 python manage.py sync_legacy_content
 ```
 
-Legacy `/guide/<pk>/` URLs redirect to unified article URLs when matching content is available.
+Legacy URLs under `/guide/<pk>/` may redirect to the corresponding unified article URL when a matching article is available.
 
 ## Tailwind CSS
 
-Install Node dependencies:
+Install JavaScript dependencies:
 
 ```bash
 npm install
 ```
 
-Build the production CSS:
+Build the CSS bundle:
 
 ```bash
 npm run build:css
 ```
 
-Run the CSS watcher:
+Run the Tailwind watcher during development:
 
 ```bash
 npm run dev:css
 ```
 
-CSS files:
+CSS source files documented for this project:
 
 - `static/css/tailwind.css`
 - `static/css/styles.css`
@@ -360,9 +393,11 @@ CSS files:
 - `static/css/forms.css`
 - `static/css/homepage-image.css`
 
+Check `package.json` for the exact scripts available in your current checkout.
+
 ## Tests and Verification
 
-Check the Django configuration:
+Run Django's system checks:
 
 ```bash
 python manage.py check
@@ -374,132 +409,64 @@ Run deployment checks:
 python manage.py check --deploy
 ```
 
-Check migrations:
+Check migration files:
 
 ```bash
 python manage.py makemigrations --check --dry-run
-python manage.py migrate
 ```
 
-Run all tests:
+Run the test suite:
 
 ```bash
 python manage.py test
 ```
 
-Run article tests:
+Run tests for the article application:
 
 ```bash
 python manage.py test artical
 ```
 
-## Production Environment
+## Production Deployment Notes
 
-Example:
+Production deployment depends on your hosting provider and server configuration. The following is a checklist, not a one-size-fits-all deployment script.
 
-```dotenv
-DJANGO_DEBUG=False
-DJANGO_SECRET_KEY=replace-with-a-strong-random-production-secret
-DJANGO_ALLOWED_HOSTS=everydayinfo.site,www.everydayinfo.site
-SITE_URL=https://everydayinfo.site
-DJANGO_MEDIA_ROOT=/var/www/everydayinfo/media
-DJANGO_STATIC_ROOT=/var/www/everydayinfo/staticfiles
-DJANGO_SECURE_SSL_REDIRECT=True
-DJANGO_HSTS_SECONDS=31536000
+1. Configure production environment variables and secrets.
+2. Set `DJANGO_DEBUG=False`.
+3. Set the correct `DJANGO_ALLOWED_HOSTS` and canonical `SITE_URL`.
+4. Install dependencies from `requirements.txt`.
+5. Back up the database and media directory.
+6. Apply migrations during a planned deployment.
+7. Run the legacy content command only if required.
+8. Run `collectstatic` if the hosting setup uses Django-collected static files.
+9. Configure the hosting server to serve static and media files correctly.
+10. Configure HTTPS and forwarded protocol settings.
+11. Verify homepage, article pages, category pages, search, admin, sitemap, robots, and media.
+12. Review security headers and logs.
 
-MYSQL_DATABASE=everydayinfo
-MYSQL_USER=database_user
-MYSQL_PASSWORD=database_password
-MYSQL_HOST=127.0.0.1
-MYSQL_PORT=3306
-```
-
-Set `SITE_URL` to the real public HTTPS origin without a trailing slash.
-
-## Production Deployment
-
-### 1. Install Dependencies
+Example commands that may be relevant to a conventional deployment:
 
 ```bash
 python -m pip install -r requirements.txt
 python manage.py check --deploy
-```
-
-### 2. Back Up Data
-
-MySQL backup:
-
-```bash
-mysqldump --single-transaction -u database_user -p everydayinfo > backup.sql
-```
-
-Media backup:
-
-```bash
-tar -czf media-backup.tar.gz /var/www/everydayinfo/media
-```
-
-### 3. Run Migrations
-
-```bash
 python manage.py migrate
-python manage.py sync_legacy_content
-```
-
-### 4. Collect Static Files
-
-```bash
 python manage.py collectstatic --no-input
-```
-
-Configure the web server or object storage to serve:
-
-- `/static/` from `DJANGO_STATIC_ROOT`
-- `/media/` from `DJANGO_MEDIA_ROOT`
-
-### 5. Create an Administrator
-
-```bash
 python manage.py createsuperuser
 ```
 
-### 6. Start Django
+A WSGI server such as Gunicorn is not included in the supplied dependency list unless you add it separately. Follow your host's supported Django deployment method.
 
-Gunicorn example:
-
-```bash
-gunicorn confi.wsgi:application --bind 127.0.0.1:8000
-```
-
-Gunicorn is not included in `requirements.txt`.
-
-### 7. Configure HTTPS
-
-Terminate TLS with a trusted proxy or web server. Make sure Django receives the correct forwarded HTTPS scheme.
-
-Verify:
-
-- Homepage
-- Article pages
-- Category pages
-- Search
-- Django Admin
-- Uploaded media
-- Sitemap
-- Robots file
-- HTTPS redirects
-- Canonical URLs
-- Security headers
-
-## Database Backups
+## Data Backups
 
 ### SQLite
 
-Stop application writes before copying:
+Stop the application before making a simple file copy:
 
 ```bash
 cp db.sqlite3 db.sqlite3.backup
 ```
+
+Use the actual database path configured by your project. Do not copy a live SQLite database while writes are active.
 
 ### MySQL
 
@@ -508,70 +475,64 @@ mysqldump --single-transaction --routines --triggers \
   -u database_user -p everydayinfo > everydayinfo.sql
 ```
 
-Back up the media directory separately:
-
-```bash
-tar -czf everydayinfo-media.tar.gz /path/to/media
-```
+Back up uploaded media separately. Restore database and media backups together when recovering the site.
 
 ## Security Checklist
 
 - Use a unique production secret key.
-- Set `DJANGO_DEBUG=False`.
+- Set `DJANGO_DEBUG=False` in production.
 - Restrict `DJANGO_ALLOWED_HOSTS`.
 - Use HTTPS.
-- Configure proxy headers correctly.
+- Configure HTTPS redirects and proxy forwarding correctly.
 - Use strong administrator passwords.
-- Keep dependencies updated.
-- Never commit `.env` or database files.
-- Never commit credentials.
-- Back up database and media before migrations.
+- Keep Django and dependencies updated.
+- Never commit `.env`, database files, or private credentials.
+- Back up the database and media before migrations.
+- Do not expose media that should remain private.
 
 ## SEO Checklist
 
-- Set `SITE_URL=https://everydayinfo.site`.
-- Verify the canonical hostname.
-- Verify `/robots.txt`.
-- Verify `/sitemap.xml`.
+- Set the canonical `SITE_URL`.
+- Verify the canonical domain.
+- Verify `/robots.txt` and `/sitemap.xml`.
 - Submit the sitemap to Google Search Console.
-- Review article and category structured data.
-- Review Open Graph images.
-- Review legacy content before indexing.
-- Add genuine author and source information.
-- Use unique article titles and descriptions.
-- Test mobile layouts.
-- Test article and category links.
-- Monitor crawl and indexing reports.
+- Verify article and breadcrumb structured data.
+- Check Open Graph images.
+- Review imported legacy content before indexing.
+- Add accurate author and source information.
+- Use unique, descriptive titles and descriptions.
+- Check mobile responsiveness.
+- Test internal links and redirects.
+- Monitor Search Console indexing and crawl reports.
 
-## Current Production Notes
+## Editorial Notes
 
-- Production content should receive editorial review.
-- Imported legacy copy should be reviewed before further indexing.
-- The veterinary and affiliate pages describe features that may not yet be connected.
-- Real author, reviewer, source, and review details should be provided rather than invented.
-- The repository does not currently include a configured newsletter provider or ad network.
-- Contact details and data-retention text must match the deployed service.
+- Review production content for accuracy.
+- Review imported legacy content before further indexing.
+- Keep disclosure pages aligned with the actual services and relationships on the site.
+- Enter real author, reviewer, and source information in the admin.
+- Ensure contact details and data-retention statements match the live hosting configuration.
 
 ## Contributing
 
 1. Fork the repository.
 2. Create a feature branch.
-3. Make focused changes.
-4. Run migration checks and tests.
+3. Make a focused change.
+4. Run Django checks and relevant tests.
 5. Test desktop and mobile layouts.
 6. Submit a pull request.
 
 Example:
 
 ```bash
-git checkout -b feature/improved-layout
+git checkout -b feature/improved-article-layout
 python manage.py test
 python manage.py makemigrations --check --dry-run
 git add .
-git commit -m "Improve layout"
-git push origin feature/improved-layout
+git commit -m "Improve article layout"
+git push origin feature/improved-article-layout
 ```
 
 ## License
 
-No license is currently specified in this repository. Add a license before permitting reuse or redistribution of the source code.
+No license is currently specified in this repository. Add a license before permitting reuse or distribution of the source code.
