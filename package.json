@@ -1,0 +1,19 @@
+{
+  "name": "multi_content",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:css": "npx @tailwindcss/cli -i ./static/css/tailwind.css -o ./static/css/styles.css --watch",
+    "build:css": "npx @tailwindcss/cli -i ./static/css/tailwind.css -o ./static/css/styles.css --minify",
+    "test": "python manage.py test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}

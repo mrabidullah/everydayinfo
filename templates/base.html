@@ -1,0 +1,9 @@
+{% load static %}<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ seo_title|default:'Good Dog Guide | Practical dog care' }}</title><meta name="description" content="{{ seo_description|default:'Clear, practical guides for responsible dog ownership.' }}">
+<meta name="robots" content="{{ page_robots|default:'index,follow' }}"><link rel="canonical" href="{{ canonical_override|default:canonical_url }}">
+<meta property="og:type" content="{% block og_type %}website{% endblock %}"><meta property="og:site_name" content="Good Dog Guide">
+<meta property="og:title" content="{{ og_title|default:seo_title|default:'Good Dog Guide' }}"><meta property="og:description" content="{{ og_description|default:seo_description|default:'Clear, practical guides for responsible dog ownership.' }}"><meta property="og:url" content="{{ canonical_override|default:canonical_url }}">{% if seo_image %}<meta property="og:image" content="{{ seo_image }}">{% endif %}
+<meta name="twitter:card" content="{% if seo_image %}summary_large_image{% else %}summary{% endif %}"><meta name="twitter:title" content="{{ og_title|default:seo_title|default:'Good Dog Guide' }}"><meta name="twitter:description" content="{{ og_description|default:seo_description|default:'Clear, practical guides for responsible dog ownership.' }}">{% if seo_image %}<meta name="twitter:image" content="{{ seo_image }}">{% endif %}
+<link rel="stylesheet" href="{% static 'css/styles.css' %}"><link rel="stylesheet" href="{% static 'css/dog-care.css' %}"><link rel="stylesheet" href="{% static 'css/forms.css' %}"><link rel="stylesheet" href="{% static 'css/homepage-image.css' %}">{% block extra_head %}{% endblock %}</head>
+<body>{% include 'header.html' %}{% block content %}{% endblock %}{% include 'footer.html' %}</body></html>

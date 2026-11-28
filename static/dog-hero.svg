@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="title desc">
+  <title id="title">A dog resting beside a house plant</title>
+  <desc id="desc">A warm editorial illustration in forest green, sage and terracotta.</desc>
+  <rect width="720" height="560" rx="36" fill="#e7eee5"/>
+  <circle cx="555" cy="112" r="68" fill="#f8f1df"/>
+  <path d="M0 408c110-70 195-62 298-7 109 58 220 67 422-15v174H0z" fill="#d6e1d3"/>
+  <path d="M100 408c44-86 79-134 110-188 27-47 31-92 16-128 49 19 78 72 66 128-9 43-44 91-78 132-31 38-46 72-49 110z" fill="#78927d"/>
+  <path d="M165 300c-48-20-80-50-96-91 43 10 79 30 108 60M207 237c-19-50-18-92 5-126 19 40 25 80 14 120M243 328c47-29 88-39 125-30-31 32-68 53-111 60" fill="none" stroke="#55745e" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M105 404h169l-19 102H126z" fill="#bd7855"/><path d="M92 398h195v25H92z" fill="#a85f42"/>
+  <ellipse cx="458" cy="421" rx="172" ry="31" fill="#b7c8b4"/>
+  <path d="M361 360c-44 20-73 56-70 97 3 40 36 66 81 65l149-4c57-2 91-30 90-70-1-31-25-55-62-66l-29-61-113-9z" fill="#f4e7cc" stroke="#234b3b" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M403 355c-22-41-70-73-113-65-9 30 1 70 31 94l43 20z" fill="#234b3b"/>
+  <path d="M512 351c22-42 70-73 113-65 9 30-1 70-31 94l-43 20z" fill="#234b3b"/>
+  <path d="M366 338c20-65 70-97 123-91 61 6 104 50 104 111 0 69-51 114-124 114-70 0-118-47-118-117 0-6 0-12 1-17z" fill="#c88d62" stroke="#234b3b" stroke-width="9"/>
+  <path d="M390 385c21-20 43-29 67-29 14 0 26 3 37 9-7 43-34 72-69 72-28 0-47-18-47-41 0-4 1-8 2-11z" fill="#f4e7cc"/>
+  <path d="M490 365c19-10 39-13 59-8 26 6 42 21 42 42 0 23-22 39-52 39-34 0-60-27-65-67z" fill="#f4e7cc"/>
+  <ellipse cx="470" cy="393" rx="11" ry="14" fill="#183629"/><ellipse cx="551" cy="393" rx="11" ry="14" fill="#183629"/>
+  <path d="M496 434c8-11 20-17 34-17 14 0 25 6 32 17-5 16-17 25-33 25-16 0-28-9-33-25z" fill="#183629"/>
+  <path d="M529 457c-4 16-14 25-28 27M529 457c5 16 15 24 29 25" fill="none" stroke="#183629" stroke-width="6" stroke-linecap="round"/>
+  <path d="M403 475v28m173-31v28" stroke="#234b3b" stroke-width="14" stroke-linecap="round"/>
+  <path d="M401 462c43 20 93 26 147 17" fill="none" stroke="#bd7855" stroke-width="17" stroke-linecap="round"/>
+  <circle cx="476" cy="478" r="10" fill="#f4e7cc"/>
+</svg>
