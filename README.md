@@ -6,15 +6,13 @@
   <a href="https://github.com/mrabidullah/everydayinfo">GitHub Repository</a>
 </p>
 
-<p align="center">
-  <img src="docs/images/01-homepage.png" alt="EverydayInfo live homepage screenshot" width="100%">
-</p>
+![EverydayInfo live homepage screenshot](./docs/images/01-homepage.png)
 
 **EverydayInfo** is a Django-based publishing website for practical guides and everyday information. The live website is available at **https://everydayinfo.site/**.
 
 The project includes an editorial homepage, searchable articles, topic categories, Django administration, SEO metadata, sitemap generation, and support for SQLite or MySQL.
 
-> **Screenshot note:** The image paths in this README are prepared for real screenshots of your website. Add your own screenshots using the exact filenames listed below. GitHub will display them automatically after you commit and push the `docs/images/` folder. Do not leave the image files missing, or the image areas will show as broken links.
+> **Important — screenshots must be committed:** This README contains image references, not the image files themselves. > Create the `docs/images/` folder, put the 10 actual PNG screenshots in it using the exact filenames listed below, > then commit and push both the README and the image files. A README-only commit cannot display screenshots that are missing from the repository.
 
 ## Live Website
 
@@ -29,47 +27,47 @@ The project includes an editorial homepage, searchable articles, topic categorie
 
 ## Website Screenshots
 
-These ten screenshot positions cover the main public-facing areas of the website. Capture the pages from your live site and save each image in `docs/images/` with the matching filename.
+These ten screenshot positions cover the main public-facing areas of the website. Capture the pages from your live site and save each image in `./docs/images/` with the matching filename.
 
 ### 1. Homepage
 
-![EverydayInfo homepage](docs/images/01-homepage.png)
+![EverydayInfo homepage](./docs/images/01-homepage.png)
 
 ### 2. Homepage — featured guides and knowledge hubs
 
-![Featured guides and knowledge hubs](docs/images/02-featured-guides.png)
+![Featured guides and knowledge hubs](./docs/images/02-featured-guides.png)
 
 ### 3. Homepage — tools and useful resources
 
-![Tools and useful resources](docs/images/03-tools-section.png)
+![Tools and useful resources](./docs/images/03-tools-section.png)
 
 ### 4. Article detail page
 
-![Article detail page](docs/images/04-article-detail.png)
+![Article detail page](./docs/images/04-article-detail.png)
 
 ### 5. Article content and reading layout
 
-![Article content layout](docs/images/05-article-content.png)
+![Article content layout](./docs/images/05-article-content.png)
 
 ### 6. Category or topic page
 
-![Category and topic page](docs/images/06-category-page.png)
+![Category and topic page](./docs/images/06-category-page.png)
 
 ### 7. Search results
 
-![Search results page](docs/images/07-search-results.png)
+![Search results page](./docs/images/07-search-results.png)
 
 ### 8. Tools page
 
-![EverydayInfo tools page](docs/images/08-tools-page.png)
+![EverydayInfo tools page](./docs/images/08-tools-page.png)
 
 ### 9. About page
 
-![About EverydayInfo page](docs/images/09-about-page.png)
+![About EverydayInfo page](./docs/images/09-about-page.png)
 
 ### 10. Django administration
 
-![Django administration dashboard](docs/images/10-django-admin.png)
+![Django administration dashboard](./docs/images/10-django-admin.png)
 
 ## Features
 
