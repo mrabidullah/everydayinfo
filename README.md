@@ -6,7 +6,7 @@
   <a href="https://github.com/mrabidullah/everydayinfo">GitHub Repository</a>
 </p>
 
-![EverydayInfo live homepage screenshot](<img width="1917" height="928" alt="image" src="https://github.com/user-attachments/assets/c58fc62b-daa9-4ac5-ac37-b507dfd5eafb" />
+(<img width="1917" height="928" alt="image" src="https://github.com/user-attachments/assets/c58fc62b-daa9-4ac5-ac37-b507dfd5eafb" />
 )
 
 **EverydayInfo** is a Django-based publishing website for practical guides and everyday information. The live website is available at **https://everydayinfo.site/**.
