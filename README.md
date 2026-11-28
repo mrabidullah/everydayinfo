@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Good Dog Guide
 
 A Django 5.2 publication platform for practical dog care and dog ownership guides. It includes a responsive editorial frontend, a flexible article CMS, keyword and source management, centralized page metadata, XML sitemap and robots rules, and preserved legacy URL handlers.
@@ -78,3 +79,6 @@ Tailwind source files are in `static/css/tailwind.css`; use `npm install` and `n
 - Imported legacy copy requires dog-care editorial review before continued indexing.
 - No newsletter provider, ad network, affiliate catalog, or veterinary review service is configured.
 - Contact, privacy, and editorial text should be checked against the actual deployed hosting and data-retention practices.
+=======
+# everydayinfo
+>>>>>>> 1fdf152de0fd0967cf69243f1bdd00d29157765a
